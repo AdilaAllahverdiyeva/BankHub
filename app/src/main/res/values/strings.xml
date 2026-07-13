@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bankhub</string>
+    <string name="balance">Balans</string>
+    <string name="balance_value">1.80₼</string>
+    <string name="pending_amount">Gözləmə məbləği: 9.92₼</string>
+    <string name="buy">Alış</string>
+    <string name="sell">Satış</string>
+    <string name="usd_azn">USD/AZN</string>
+    <string name="eur_azn">EUR/AZN</string>
+    <string name="rub_azn">RUB/AZN</string>
+    <string name="usd_rate">1.695</string>
+    <string name="eur_rate">1.828</string>
+    <string name="rub_rate">0.0193</string>
+    <string name="received_directives">Alınmalı Sərəncamlar</string>
+    <string name="suspended_directives">Dondurulmuş Sərəncamlar</string>
+    <string name="service">Xidmət şəbəkəsi</string>
+    <string name="tariff">Tariflər</string>
+    <string name="help">Tez-tez verilən suallar</string>
+    <string name="received_directives_subtitles">DSMF, Vergi, Tibbi, İşsizlik</string>
+    <string name="edvgerial">ƏDV geri al</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="add_new_receipt">Çeki əlavə et</string>
+    <string name="transfer_balance">Köçürmə balansı</string>
+    <string name="recent_receiptes">Son çeklər</string>
+    <string name="returned">Qaytarılan</string>
+    <string name="is_waiting">Gözləmədədir</string>
+    <string name="cancelled">Ləğv olunan</string>
+    <string name="apple_inc">APPLE Inc.</string>
+    <string name="default_receipt_amount">1080.00 $</string>
+    <string name="order_status">Sifarişin statusu</string>
+    <string name="active">Aktiv</string>
+    <string name="order_direction">Sifarişin istiqaməti</string>
+    <string name="created_order">Sifariş yaradıldı</string>
+    <string name="default_date">11.02.2025, 18:29</string>
+    <string name="order_price">Sifariş olunan qiymət</string>
+    <string name="share_quantity">Səhm sayı</string>
+    <string name="trade_amount">Əqdin məbləği</string>
+    <string name="order_type">Sifariş növü</string>
+    <string name="limit_order">Limit sifarişi</string>
+    <string name="commission">Komissiya</string>
+    <string name="default_store_name">BAZARSTORE</string>
+
+</resources>

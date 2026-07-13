@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bankhub_white">#FFFFFF</color>
+    <color name="bankhub_light_gray">#969BA6</color>
+    <color name="bankhub_black">#0F131E</color>"
+    <color name="bankhub_green">#62C144</color>
+    <color name="bankhub_light_blue">#F1F2F7</color>
+    <color name="bankhub_green_background">#1541C317</color>
+    <color name="bankhub_orange">#FFB800</color>
+    <color name="bankhub_orange_background">#1FFFB800</color>
+    <color name="bankhub_red">#FF174F</color>
+    <color name="bankhub_red_background">#14FF174F</color>
+</resources>

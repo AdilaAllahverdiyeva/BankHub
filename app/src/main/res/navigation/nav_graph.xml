@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    app:startDestination="@id/moreFragment"
+    android:id="@+id/nav_graph">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.bankhub.HomeFragment"
+        android:label="Home" />
+
+    <fragment
+        android:id="@+id/operationsFragment"
+        android:name="com.example.bankhub.OperationsFragment"
+        android:label="Operations" />
+
+    <fragment
+        android:id="@+id/moreFragment"
+        android:name="com.example.bankhub.MoreFragment"
+        android:label="More"
+        tools:layout="@layout/fragment_more">
+
+        <action
+            android:id="@+id/action_moreFragment_to_cardDetailFragment"
+            app:destination="@id/cardDetailFragment"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/cardDetailFragment"
+        android:name="com.example.bankhub.CardDetailFragment"
+        android:label="CardDetail">
+
+        <action
+            android:id="@+id/action_cardDetailFragment_to_receiptDetailsFragment"
+            app:destination="@id/receiptDetailsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/receiptDetailsFragment"
+        android:name="com.example.bankhub.ReceiptDetailsFragment" />
+</navigation>

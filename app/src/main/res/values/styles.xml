@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Text.Caption" parent="">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/bankhub_light_gray</item>
+    </style>
+
+    <style name="Text.Balance" parent="">
+        <item name="android:textSize">32sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/bankhub_black</item>
+    </style>
+
+    <style name="Text.Title" parent="">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/bankhub_light_gray</item>
+    </style>
+
+    <style name="Text.Amount" parent="">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/bankhub_black</item>
+    </style>
+
+    <style name="Text.Small" parent="">
+        <item name="android:textSize">10sp</item>
+        <item name="android:textColor">@color/bankhub_light_gray</item>
+    </style>
+
+    <style name="Text.ItemTitle" parent="">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/bankhub_black</item>
+    </style>
+
+    <style name="Text.CardBalance" parent="">
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/bankhub_black</item>
+    </style>
+
+    <style name="Text.Button" parent="">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/bankhub_black</item>
+    </style>
+
+    <style name="Text.SectionTitle" parent="">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/bankhub_black</item>
+    </style>           //baxxxxxxxxxxxxx
+
+    <style name="Text.Subtitle" parent="">
+        <item name="android:textSize">11sp</item>
+        <item name="color">@color/bankhub_black</item>
+    </style>
+
+    <style name="Text.Amount.Positive" parent="">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/bankhub_green</item>
+    </style>
+
+    <style name="Text.Amount.Negative" parent="">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/bankhub_red</item>
+    </style>
+
+    <style name="Text.Amount.Pending" parent="">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/bankhub_orange</item>
+    </style>
+
+    <style name="Text.DetailLabel" parent="">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/bankhub_light_gray</item>
+    </style>
+
+    <style name="Text.DetailValue" parent="">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/bankhub_black</item>
+    </style>
+
+    <style name="Text.BottomNavigation" parent="">
+        <item name="android:textSize">11sp</item>
+        <item name="android:textColor">@color/bankhub_light_gray</item>
+    </style>
+
+    <style name="ShapeAppearanceOverlay.AppName.Circle">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <style name="Text.Balance.Card" parent="">
+        <item name="android:textSize">32sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/bankhub_white</item>
+    </style>
+</resources>
